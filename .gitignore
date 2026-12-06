@@ -1,0 +1,7 @@
+# OpenCode / local tool settings
+.opencode/
+opencode.json
+
+# Development scratch files
+_*
+*.sql
